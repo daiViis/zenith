@@ -110,8 +110,8 @@ const StreamlinedTodoItem: React.FC<StreamlinedTodoItemProps> = ({ todo, onEdit 
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       sx={{
-        mb: 0.5,
-        p: 1.5,
+        mb: 1,
+        p: 2,
         borderRadius: 1,
         border: '1px solid',
         borderColor: isSelected 
@@ -134,7 +134,7 @@ const StreamlinedTodoItem: React.FC<StreamlinedTodoItemProps> = ({ todo, onEdit 
       }}
     >
       {/* Main Content Row */}
-      <Box display="flex" alignItems="center" gap={1.5}>
+      <Box display="flex" alignItems="center" gap={1}>
         {/* Checkbox */}
         {bulkOperationMode ? (
           <Checkbox

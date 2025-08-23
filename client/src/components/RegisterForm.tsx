@@ -68,7 +68,7 @@ const RegisterForm: React.FC<RegisterFormProps> = ({ onToggleMode }) => {
       sx={{ backgroundColor: 'background.default' }}
     >
       <Card sx={{ width: '100%', maxWidth: 400, mx: 2 }}>
-        <CardContent sx={{ p: 4 }}>
+        <CardContent sx={{ p: 3 }}>
           <Typography variant="h4" component="h1" gutterBottom textAlign="center">
             Sign Up
           </Typography>

@@ -219,7 +219,7 @@ const CompactSmartLists: React.FC = () => {
       </Box>
 
       {/* Smart Lists */}
-      <List dense sx={{ py: 0.5 }}>
+      <List dense sx={{ py: 1 }}>
         {smartLists.map((list) => (
           <ListItem key={list.id} disablePadding>
             <Tooltip 

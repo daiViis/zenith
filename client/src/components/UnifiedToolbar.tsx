@@ -115,8 +115,8 @@ const UnifiedToolbar: React.FC<UnifiedToolbarProps> = ({
   };
 
   return (
-    <Paper sx={{ p: { xs: 1, sm: 1.5 }, mb: 2, border: '1px solid', borderColor: 'divider' }}>
-      <Box display="flex" alignItems="center" gap={{ xs: 1, sm: 1.5 }} flexWrap="wrap">
+    <Paper sx={{ p: 2, mb: 2, mt: 1, mx: 2, border: '1px solid', borderColor: 'divider' }}>
+      <Box display="flex" alignItems="center" gap={1} flexWrap="wrap">
         {/* Search */}
         <TextField
           size="small"
@@ -352,7 +352,7 @@ const UnifiedToolbar: React.FC<UnifiedToolbarProps> = ({
       {/* Category Filter Dropdown */}
       {categoryFilterOpen && (
         <Box sx={{ position: 'absolute', zIndex: 10, top: '100%', left: 0 }}>
-          <Paper sx={{ mt: 1, p: 1 }}>
+          <Paper sx={{ mt: 1, p: 2 }}>
             <FormControl size="small" sx={{ minWidth: 120 }}>
               <Select
                 value={filter.category || 'all'}
